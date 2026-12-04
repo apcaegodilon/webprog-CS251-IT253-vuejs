@@ -1,21 +1,124 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>My first Vue page</title>
-    <link rel="stylesheet" href="css/style.css?version=0.1">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alfriezrysen E. Godilon | Personal Profile</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/rwd.css?version=0.1">
 </head>
 <body>
 
-<h1>Vue Example</h1>
+    <div class="container py-4">
 
-<p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
+        <nav class="pill-navbar mb-4">
+            <a href="#" class="brand-name">Alfriezrysen</a>
+            <ul class="nav-links">
+                <li><a href="#about">Me</a></li>
+                <li><a href="#experience">More about me</a></li>
+                <li><a href="#education">More me</a></li>
+            </ul>
+        </nav>
 
-<div id="app">
-  {{ message }}
-</div>
+        <main class="bento-grid">
 
-<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-<script src="js/vue.js"></script>
+            <aside class="bento-card profile-sidebar">
+                <div class="card-meta">
+                    <span>BSCS</span>
+                    <span>ASIA PACIFIC COLLEGE</span>
+                </div>
 
+                <img src="Self.jpg" alt="Alfriezrysen E. Godilon" class="profile-img my-3">
+
+                <h2 class="h5 fw-bold text-center mb-1">Alfriezrysen E. Godilon</h2>
+                <p class="text-muted small text-center mb-3">Computer Science Student</p>
+
+                <div class="badge-group">
+                    <span class="pill-badge badge-blue">BSCS at APC</span>
+                    <span class="pill-badge badge-purple">Online Gaming</span>
+                    <span class="pill-badge badge-teal">Music Lover</span>
+                    <span class="pill-badge badge-indigo">Interested in Tech</span>
+                    <span class="pill-badge badge-slate">Learning More About Programming</span>
+                </div>
+            </aside>
+
+            <section id="about" class="bento-card about-card">
+                <span class="section-tag">Something about me 🤑</span>
+                <h1 class="hero-title mt-2">Hello! I'm Alfriezrysen, welcome to my personal space.</h1>
+                <p class="text-secondary mt-3">
+                    I am an undergraduate student pursuing a degree in <strong>Computer Science</strong>.
+                    Outside of learning about programming, I enjoy playing online games (spend my time mostly doing this 😎), listening to music, and exploring new technologies.
+                </p>
+
+                <div class="action-buttons mt-4">
+                    <a href="https://www.w3schools.com/" target="_blank" rel="noopener" class="btn-pill btn-primary-pill">
+                        Favorite Site for Navigating Web Programming: W3Schools 🙌
+                    </a>
+                    <a href="#experience" class="btn-pill btn-outline-pill">My Skills</a>
+                    <a href="#education" class="btn-pill btn-outline-pill">Education</a>
+                </div>
+            </section>
+
+            <section class="bento-card goals-card">
+                <span class="section-tag">Goals & Focus</span>
+                <h3 class="h5 fw-bold mt-2">Goals In Life / Dream</h3>
+                <p class="text-secondary mb-3">
+                    To become successful in the tech industry and achieve my personal goals through continuous learning and building practical software.
+                </p>
+                <div class="status-bar">
+                    <span>Techonology</span>
+                    <span class="status-pill">Currently Learning More About It</span>
+                </div>
+            </section>
+
+            <section id="experience" class="bento-card experience-card">
+                <span class="section-tag">IT Experience & Skills</span>
+                <p class="text-secondary small mt-2">
+                    Being taught and learning by myself as well about Python, CSS, HTML, and more
+                </p>
+
+                <div class="table-responsive mt-3">
+                    <table class="table table-hover align-middle mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Skill</th>
+                                <th>Experience Level</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="fw-semibold">HTML & CSS</td>
+                                <td><span class="badge bg-primary-subtle text-primary rounded-pill">Toddler</span></td>
+                            </tr>
+                            <tr>
+                                <td class="fw-semibold">Python & Programming</td>
+                                <td><span class="badge bg-primary-subtle text-primary rounded-pill">Toddler</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="education" class="bento-card education-card">
+                <span class="section-tag">Education & Hobbies</span>
+
+                <h4 class="h6 fw-bold mt-3 mb-2">Education Background</h4>
+                <ul class="clean-list mb-3">
+                    <li><strong>College:</strong> BS in Computer Science</li>
+                    <li><strong>Secondary:</strong> Senior High School & Junior High School</li>
+                    <li><strong>Primary:</strong> Elementary Education</li>
+                </ul>
+
+                <h4 class="h6 fw-bold mb-2">Hobbies & Interests</h4>
+                <ol class="clean-list mb-0">
+                    <li>Playing online games</li>
+                    <li>Listening to music</li>
+                    <li>Learning new technologies</li>
+                </ol>
+            </section>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
