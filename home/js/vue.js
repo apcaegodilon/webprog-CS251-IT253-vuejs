@@ -1,9 +1,10 @@
   const app = Vue.createApp({
    data() {
     return {
-     message: "Hello hi Hello"
+     message: "Hello! just finished moving css and js along."
     }
    }
   })
-  
+ 
   app.mount('#app')
+ 
