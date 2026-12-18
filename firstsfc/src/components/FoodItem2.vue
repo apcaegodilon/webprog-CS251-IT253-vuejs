@@ -1,5 +1,5 @@
 <template>
-   <div class="grapes">
+   <div class="mango">
     <h2>{{ name }}</h2>
     <p>{{ message }}</p>
   </div>
